@@ -7,6 +7,7 @@
 <title>Il mondo di Crigon - Saverix Production</title>
 <style>
 * { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
 body {
   margin: 0;
   font-family: Verdana, sans-serif;
@@ -15,23 +16,12 @@ body {
   text-align: center;
 }
 header {
-  position: relative;
-  overflow: hidden;
   background: linear-gradient(#65c9ff, #d9f6ff);
-  padding: 35px 20px 100px;
-}
-header::after {
-  content: "";
-  position: absolute;
-  bottom: -65px;
-  left: -10%;
-  width: 120%;
-  height: 150px;
-  background: #79c94e;
-  border-radius: 50% 50% 0 0;
+  padding: 35px 20px 30px;
+  border-bottom: 15px solid #79c94e;
 }
 .brand {
-  font-size: 13px;
+  font-size: 14px;
   letter-spacing: 3px;
   font-weight: bold;
 }
@@ -40,6 +30,10 @@ h1 {
   color: #237b43;
   text-shadow: 3px 3px white;
   margin: 20px 0;
+}
+header p {
+  font-size: 20px;
+  font-weight: bold;
 }
 nav {
   background: #237b43;
@@ -53,7 +47,7 @@ nav a {
   margin: 8px 18px;
 }
 main {
-  max-width: 1150px;
+  max-width: 1200px;
   margin: auto;
   padding: 30px 20px;
 }
@@ -92,11 +86,13 @@ h2 {
   display: inline-block;
   background: #237b43;
   color: white;
-  padding: 15px 24px;
+  padding: 18px 28px;
   border-radius: 30px;
+  font-size: 17px;
   font-weight: bold;
   text-decoration: none;
   margin: 10px 0;
+  box-shadow: 0 5px 0 #185b30;
 }
 .button:hover {
   background: #185b30;
@@ -148,116 +144,138 @@ h2 {
   padding: 30px;
   line-height: 1.8;
 }
+.friend {
+  border-radius: 28px;
+  padding: 20px;
+  background: #ffffff;
+  box-shadow: 0 6px 15px #00000015;
+  border: 3px solid #8bd65b;
+}
+.friend:nth-child(2) {
+  background: #fff1fb;
+  border-color: #ed99d5;
+}
+.friend:nth-child(3) {
+  background: #edf8ff;
+  border-color: #82cfff;
+}
+.friend img {
+  width: 100%;
+  height: 260px;
+  object-fit: contain;
+  transition: transform 0.3s;
+}
+.friend:hover img {
+  transform: scale(1.05);
+}
+.friend h3 {
+  font-size: 26px;
+  margin: 12px 0;
+}
 footer {
   background: #234b35;
   color: white;
   padding: 30px 20px;
   margin-top: 30px;
 }
+@media (max-width: 600px) {
+  .hero, .friends { padding: 18px; }
+  .cards { grid-template-columns: 1fr; }
+  nav a { margin: 8px; }
+}
 </style>
 </head>
 <body>
 
 <header>
-  <div class="brand">SAVERIX PRODUCTION</div>
-  <h1>🐉 Il mondo di Crigon</h1>
-  <p>🌈 Cresciamo insieme a Crigon 🌈</p>
+<div class="brand">SAVERIX PRODUCTION</div>
+<h1>🐉 Il mondo di Crigon</h1>
+<p>🌈 Cresciamo insieme a Crigon 🌈</p>
 </header>
 
 <nav>
-  <a href="#libro">📖 Il libro</a>
-  <a href="#amici">💚 Gli amici</a>
-  <a href="#regali">🎁 I regali</a>
+<a href="#libro">📖 Il libro</a>
+<a href="#amici">💚 Gli amici</a>
+<a href="#regali">🎁 I regali</a>
 </nav>
 
 <main>
 
 <section class="hero" id="libro">
-  <img class="cover" src="copertina.png.png"
-  alt="Copertina di Crigon e il vulcano della rabbia">
+<img class="cover" src="copertina.png.png" alt="Copertina di Crigon e il vulcano della rabbia">
 
-  <div class="intro">
-    <h2>Benvenuti, piccoli esploratori!</h2>
-    <p>Nel Villaggio delle Colline Tonde
-    vi aspettano Crigon, Cromì e Bambù!</p>
-
-    <h3 class="book-title">
-      Crigon e il vulcano della rabbia
-    </h3>
-
-    <p>Una fiaba da leggere e colorare,
-    ricca di amicizia, emozioni,
-    giochi educativi e piccoli superpoteri!</p>
-
-    <a class="button" href="#regali">
-      🎁 Scopri i tuoi regali
-    </a>
-  </div>
+<div class="intro">
+<h2>Benvenuti, piccoli esploratori!</h2>
+<p>Nel Villaggio delle Colline Tonde vi aspettano Crigon, Cromì e Bambù!</p>
+<h3 class="book-title">Crigon e il vulcano della rabbia</h3>
+<p>Una fiaba da leggere e colorare, ricca di amicizia, emozioni, giochi educativi e piccoli superpoteri!</p>
+<a class="button" href="#regali">🎁 Scopri i tuoi regali</a>
+</div>
 </section>
 
 <section id="amici" class="friends">
-  <h2>Conosci i nostri amici!</h2>
-  <div class="cards">
-    <article>
-      <h3>💚 Crigon</h3>
-      <p>Un draghetto curioso che impara
-      a conoscere le proprie emozioni.</p>
-    </article>
-    <article>
-      <h3>🌈 Cromì</h3>
-      <p>La simpatica camaleonte
-      dai mille colori.</p>
-    </article>
-    <article>
-      <h3>🐼 Bambù</h3>
-      <p>Un dolcissimo panda,
-      allegro e affettuoso.</p>
-    </article>
-  </div>
+<h2>Conosci i nostri amici!</h2>
+<p>Tre amici speciali, mille emozioni e tante avventure!</p>
+
+<div class="cards">
+
+<article class="friend">
+<img src="crigon.png" alt="Crigon il draghetto">
+<h3>💚 Crigon</h3>
+<p>Un draghetto curioso e pieno di energia che impara a conoscere le proprie emozioni e a ritrovare la calma.</p>
+</article>
+
+<article class="friend">
+<img src="Cromi.png" alt="Cromì la simpatica camaleonte">
+<h3>🌈 Cromì</h3>
+<p>Una simpatica camaleonte, creativa e fantasiosa. Cambia colore a seconda delle emozioni che prova!</p>
+</article>
+
+<article class="friend">
+<img src="bambu.png" alt="Bambù il panda">
+<h3>🐼 Bambù</h3>
+<p>Un dolce panda, calmo e saggio. Sa ascoltare, consolare e aiutare a trovare la soluzione giusta!</p>
+</article>
+
+</div>
 </section>
 
 <section id="regali">
-  <h2 class="section-title">🎁 I regali di Crigon</h2>
-  <p>Materiali gratuiti da scaricare
-  con l'aiuto di un adulto.</p>
+<h2 class="section-title">🎁 I regali di Crigon</h2>
+<p>Materiali gratuiti da scaricare con l'aiuto di un adulto.</p>
 
-  <div class="cards">
+<div class="cards">
 
-    <article class="card">
-      <img src="diploma.png"
-      alt="Diploma delle emozioni a colori">
-      <h3>Diploma delle emozioni</h3>
-      <p>Hai conquistato il tuo primo superpotere!</p>
-      <a class="button" href="diploma.png" download>
-        Scarica il diploma
-      </a>
-    </article>
+<article class="card">
+<img src="diploma.png" alt="Diploma delle emozioni a colori">
+<h3>Diploma delle emozioni</h3>
+<p>Hai conquistato il tuo primo superpotere!</p>
+<a class="button" href="diploma.png" download>Scarica il diploma</a>
+</article>
 
-    <article class="card">
-      <div class="symbol">🎨</div>
-      <h3>Le avventure a colori</h3>
-      <p>Illustrazioni per aiutarti a colorare
-      i tuoi personaggi preferiti.</p>
-      <span class="status">In arrivo</span>
-    </article>
+<article class="card">
+<div class="symbol">🎨</div>
+<h3>Le avventure a colori</h3>
+<p>Illustrazioni per aiutarti a colorare i tuoi personaggi preferiti.</p>
+<span class="status">In arrivo</span>
+</article>
 
-    <article class="card">
-      <div class="symbol">📚</div>
-      <h3>Le prossime avventure</h3>
-      <p>Nuove storie, nuove emozioni
-      e nuovi amici da conoscere!</p>
-      <span class="status">Prossimamente</span>
-    </article>
+<article class="card">
+<div class="symbol">📚</div>
+<h3>Le prossime avventure</h3>
+<p>Nuove storie, nuove emozioni e nuovi amici da conoscere!</p>
+<span class="status">Prossimamente</span>
+</article>
 
-  </div>
+</div>
 </section>
 
 </main>
 
 <footer>
-  <p>💚 Cresciamo insieme a Crigon 💚</p>
-  <p>© 2026 Saverix Production</p>
-  <p>Tutti i diritti riservati.</p>
+<p>💚 Cresciamo insieme a Crigon 💚</p>
+<p>© 2026 Saverix Production</p>
+<p>Tutti i diritti riservati.</p>
 </footer>
 
 </body>
