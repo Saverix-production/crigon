@@ -183,6 +183,15 @@ footer {
   .cards { grid-template-columns: 1fr; }
   nav a { margin: 8px; }
 }
+.volume{display:flex;flex-direction:column;align-items:center;line-height:1.5}
+.volume img{margin-top:20px;max-width:290px;aspect-ratio:1;object-fit:contain;transition:transform .2s}
+.volume a:hover img{transform:translateY(-4px)}
+.volume h3{font-size:22px;margin:12px auto 0;max-width:390px;text-wrap:balance}
+.volume p{max-width:380px}
+.volume small{margin-top:auto;font-size:15px;font-weight:bold;padding:10px 0}
+.volume:nth-child(2) .status{background:#ffdfef;color:#832358}
+.volume:nth-child(2) .button{background:#a52053;box-shadow:0 5px #751638}
+@media(max-width:600px){.volume{padding:16px}.volume .button{padding:14px;font-size:16px}.intro{min-width:0;flex-basis:100%}}
 </style>
 </head>
 <body>
@@ -194,10 +203,10 @@ footer {
 </header>
 
 <nav>
-<a href="#libro">📖 Il libro</a>
+<a href="#libro">📖 Benvenuti</a>
 <a href="#amici">💚 Gli amici</a>
-<a href="#regali">🎁 I regali</a>
-<a href="alice.html">🐨 Alice la koala</a>
+<a href="#regali">🎁 Libri e regali</a>
+
 </nav>
 
 <main>
@@ -210,10 +219,12 @@ footer {
 <p>Nel Villaggio delle Colline Tonde vi aspettano Crigon, Cromì e Bambù!</p>
 <h3 class="book-title">Crigon e il vulcano della rabbia</h3>
 <p>Una fiaba da leggere e colorare, ricca di amicizia, emozioni, giochi educativi e piccoli superpoteri!</p>
-<a class="button" href="#regali">🎁 Scopri i tuoi regali</a>
+<a class="button" href="#regali">📚 Esplora la collana</a>
 </div>
 </section>
 
+<section id="regali"><h2 class="section-title">Le avventure di Crigon</h2><div class="cards"><article class="card volume"><strong class="status">Volume 1</strong><a href="vulcano.html"><img src="copertina.png.png" alt="Crigon e il vulcano della rabbia"></a><h3>Crigon e il vulcano della rabbia</h3><p>Quando la rabbia sale come la lava, come fa Crigon a ritrovare la calma?</p><small>Diploma delle emozioni e storia a colori</small><a class="button" href="vulcano.html" aria-label="Scopri i tuoi regali per Crigon e il vulcano della rabbia">🎁 Scopri i tuoi regali</a></article>
+<article class="card volume"><strong class="status">Volume 2</strong><a href="alice.html"><img src="alice.webp" alt="Crigon incontra Alice la Koala e la melodia del coraggio"></a><h3>Crigon incontra Alice la Koala e la melodia del coraggio</h3><p>Alice vorrebbe cantare, ma le manca il coraggio. Chi la aiuterà a fare il primo passo?</p><small>Canzone e diploma del coraggio</small><a class="button" href="alice.html" aria-label="Scopri i tuoi regali per Crigon incontra Alice la Koala e la melodia del coraggio">🎁 Scopri i tuoi regali</a></article></div></section>
 <section id="amici" class="friends">
 <h2>Conosci i nostri amici!</h2>
 <p>Tre amici speciali, mille emozioni e tante avventure!</p>
@@ -236,38 +247,6 @@ footer {
 <img src="bambu.png" alt="Bambù il panda">
 <h3>🐼 Bambù</h3>
 <p>Un dolce panda, calmo e saggio. Sa ascoltare, consolare e aiutare a trovare la soluzione giusta!</p>
-</article>
-
-</div>
-</section>
-
-<section id="regali">
-<h2 class="section-title">🎁 I regali di Crigon</h2>
-<p>Materiali gratuiti da scaricare con l'aiuto di un adulto.</p>
-
-<div class="cards">
-
-<article class="card">
-<img src="diploma.png" alt="Diploma delle emozioni a colori">
-<h3>Diploma delle emozioni</h3>
-<p>Hai conquistato il tuo primo superpotere!</p>
-<a class="button" href="diploma.png" download>Scarica il diploma</a>
-</article>
-
-<article class="card">
-<h3>🎨 Le avventure a colori</h3>
-<p>Scopri i colori dei nostri amici!</p>
-<img src="storia1.png" alt="Prima parte">
-<a class="button" href="storia1.png" download>Scarica la parte 1</a>
-<img src="storia2.png" alt="Seconda parte">
-<a class="button" href="storia2.png" download>Scarica la parte 2</a>
-</article>
-
-<article class="card">
-<div class="symbol">📚</div>
-<h3>Le prossime avventure</h3>
-<p>Nuove storie, nuove emozioni e nuovi amici da conoscere!</p>
-<a class="button" href="alice.html">🐨 I regali di Alice</a>
 </article>
 
 </div>
